@@ -30,14 +30,6 @@ const khayer = {
 };
 ```
 
-### ⚡ &nbsp;Toolbox
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,tailwind,postgres,supabase,redis,docker,vercel,githubactions,git,linux,python&perline=8&theme=dark" alt="Skills" />
-  </a>
-</p>
-
 ### 📊 &nbsp;GitHub stats
 
 <p align="center">

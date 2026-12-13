@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:15803d,100:22c55e&height=130&section=header&text=Khayer%20Tawileh&fontSize=40&fontColor=ffffff&fontAlignY=32&desc=Full-stack%20engineer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20AI&descAlignY=56&descSize=14&animation=fadeIn" width="75%" alt="Khayer Tawileh" />
+  <img src="./assets/terminal.svg" width="620" alt="Terminal: whoami → Khayer Tawileh, Full-stack engineer · Web · Mobile · AI" />
 </p>
 
 <p align="center">
@@ -49,11 +49,4 @@ const khayer = {
   <img src="https://streak-stats.demolab.com?user=mktawileh&theme=tokyonight&hide_border=true&background=0d0d14&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideLabels=ecebf2&dates=8b8a99&currStreakNum=ffffff&sideNums=ffffff" alt="Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mktawileh&bg_color=0d0d14&color=ecebf2&line=22c55e&point=16a34a&area=true&area_color=14532d&hide_border=true&radius=12" width="100%" alt="Contribution graph" />
-</p>
 
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:15803d,100:052e16&height=70&section=footer" width="75%" />
-</p>

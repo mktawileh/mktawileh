@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d14,50:3b2f8f,100:c6ff5e&height=220&section=header&text=Mohamed%20Tawileh&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20engineer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Mohamed Tawileh" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d14,50:3b2f8f,100:c6ff5e&height=220&section=header&text=Khayer%20Tawileh&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20engineer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Khayer Tawileh" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /> &nbsp;About me
 
 ```ts
-const mohamed = {
+const khayer = {
   role:      "Full-stack Engineer",
   focus:     ["Web platforms", "Mobile apps", "AI agents", "Typed APIs"],
   stack:     { frontend: ["React", "Next.js", "React Native"], backend: ["NestJS", "Node.js", "PostgreSQL"] },

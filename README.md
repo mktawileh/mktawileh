@@ -41,7 +41,7 @@ const khayer = {
 ### 📊 &nbsp;GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mktawileh&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d0d14&title_color=22c55e&icon_color=16a34a&text_color=ecebf2" alt="Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mktawileh&custom_title=Khayer%27s%20GitHub%20Stats&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d0d14&title_color=22c55e&icon_color=16a34a&text_color=ecebf2" alt="Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mktawileh&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d0d14&title_color=22c55e&text_color=ecebf2" alt="Top languages" />
 </p>
 
